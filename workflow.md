@@ -1,6 +1,6 @@
 ```mermaid
 flowchart TD
-    A[MID registration phase] --> B[Data]
+    A[ registration phase] --> B[Data]
     B --> C[Upload Tool]
     C --> D[MD definition]
     D --> E[Upload Data]
@@ -12,7 +12,7 @@ flowchart TD
     J -->|Yes| K[Logout To Get]
     J -->|No| L[OK]
     K -->|No| M[Yes]
-    M --> N[Add or Remove TextScripts (embedded on)]
+    M --> N[Add or Remove TextScripts ]
     N --> O[Offer manual, lower automated]
     O --> P[Password]
 ```
