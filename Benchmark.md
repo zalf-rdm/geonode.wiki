@@ -1,5 +1,6 @@
 
 # List of Repositories and Geoportals
+To design our UI, we explored some of the world’s leading reference platforms to understand best practices and shape our own solution.
 
 **Main Ones**
 
