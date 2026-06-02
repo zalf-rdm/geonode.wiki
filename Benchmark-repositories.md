@@ -1,5 +1,5 @@
-# Benchmark repositories
-List of Repositories and Geoportals
+
+# List of Repositories and Geoportals
 
 **Main Ones**
 
