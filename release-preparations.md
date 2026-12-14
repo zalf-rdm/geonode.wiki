@@ -9,8 +9,9 @@ This guides you on howto prepare a new zalf/geonode update.
   * `PRODUCTION_PACKAGE_NAME`: set this production package name (zalf-django-geonode-mapstore-client)
   * `PRODUCTION_BRANCH`: set this to new production branch (GeoNode-Mapstore-Client-v5.0.3-zalf00X)
 * create a new protected branch, named after the going to release of the version e.g. GeoNode-Mapstore-Client-v5.0.3-zalf00X
-* create release from the new branch
+* check that new .post image got build correctly
 * clean up branches
+* create release from the new branch
 
 ## GeoNode
 
