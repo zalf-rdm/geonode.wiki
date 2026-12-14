@@ -1,3 +1,3 @@
 Welcome to the zalf geonode wiki!
 
-[release preparation guide](release preparation)
+[release preparation guide](release-preparations)
